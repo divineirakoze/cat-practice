@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Home - Agriculture Portal</title>
+</head>
+<body class="bg-zinc-900 min-h-screen">
+
+    <div class="bg-[#e0f7f9] max-w-6xl mx-auto min-h-screen flex flex-col">
+        
+        <nav class="bg-green-700 text-white p-4 flex flex-wrap justify-between items-center gap-4">
+            <div class="flex flex-wrap gap-4 md:gap-8 font-bold text-sm md:text-lg">
+                <a href="home.html" class="hover:bg-green-800 px-2 py-1 rounded">Home</a>
+                <a href="crop.html" class="hover:bg-green-800 px-2 py-1 rounded">Product&crop</a>
+                <a href="farmer.html" class="hover:bg-green-800 px-2 py-1 rounded">Farmers</a>
+                <a href="prce.html" class="hover:bg-green-800 px-2 py-1 rounded">Market price</a>
+            </div>
+            <div class="flex items-center gap-2 font-bold text-lg">
+                <span>log out</span>
+                <div class="w-10 h-10 bg-black rounded-full border-2 border-white overflow-hidden">
+                    <img src="images.jpg" alt="User" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </nav>
+
+        <div class="w-full h-40 md:h-64 overflow-hidden border-b-4 border-white">
+            <img src="download (3).jpg" 
+                 class="w-full h-full object-cover" alt="Vegetables">
+        </div>
+
+        <div class="flex flex-row justify-center md:justify-end p-4 items-center gap-2">
+            <input type="text" placeholder="search the product" class="rounded-full px-4 py-1 text-sm shadow-inner w-48 md:w-64 border-none">
+            <span class="font-bold text-lg">search</span>
+        </div>
+
+        <main class="p-4 md:p-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                
+                <div class="bg-white p-6 shadow-xl rounded-sm">
+                    <h2 class="text-2xl font-bold mb-6 text-center">categories</h2>
+                    <div class="grid grid-cols-2 gap-y-4 text-lg">
+                        <div class="flex items-center gap-2">🍎 Fruit</div>
+                        <div class="flex items-center gap-2">🥦 Vegetables</div>
+                        <div class="flex items-center gap-2">🌾 grain</div>
+                        <div class="flex items-center gap-2 italic">etc...</div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 shadow-xl rounded-sm">
+                    <h2 class="text-2xl font-bold mb-6 text-center">Featured product</h2>
+                    <div class="space-y-3 font-medium text-lg mb-6">
+                        <div class="flex items-center gap-3">🍅 Tomatoes - 500 RWF/kg</div>
+                        <div class="flex items-center gap-3">🌽 Maize - 400 RWF/kg</div>
+                        <div class="flex items-center gap-3">🥔 Potatoes - 300 RWF/kg</div>
+                        <div class="flex items-center gap-3">🥛 Fresh Milk - 700 RWF/L</div>
+                        <div class="flex items-center gap-3">🥭 mango - 500 RWF/kg</div>
+                    </div>
+                    <div class="flex justify-center">
+                        <button class="bg-green-600 text-white px-8 py-2 rounded-full font-bold hover:bg-green-700">all product</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 flex justify-center">
+                <div class="bg-white p-10 shadow-xl text-center w-full max-w-md">
+                    <h2 class="text-2xl font-bold mb-8">meet with the farmers</h2>
+                    <button class="bg-green-700 text-white px-10 py-3 rounded-xl font-bold text-xl hover:scale-105 transition-transform">
+                        all farmers
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="mt-auto bg-green-300 text-center py-3 font-bold text-xl tracking-tight">
+            kigali, Rwanda
+        </footer>
+    </div>
+
+</body>
+</html>
